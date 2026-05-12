@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+credentials/
+*-service-account.json
+*-credentials.json
+gcp-*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Data / outputs
+*.jsonl
+data/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

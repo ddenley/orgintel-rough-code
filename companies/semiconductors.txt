@@ -1,0 +1,13 @@
+# Semiconductor manufacturers
+stmicro
+infineon
+nxp
+texas instruments
+qualcomm
+intel corp
+samsung electronics
+taiwan semiconductor
+
+# Semiconductor equipment
+asml
+applied materials
